@@ -72,7 +72,7 @@ CTAS = {
 
 STRICT = "--strict" in sys.argv
 
-CATEGORY_ORDER = ["Our services", "Georgia DUI school", "After a DUI in Georgia", "Anger management"]
+CATEGORY_ORDER = ["Our services", "Georgia DUI school", "After a DUI in Georgia", "Anger management", "Policies"]
 
 
 def esc(s):
@@ -200,6 +200,7 @@ def chrome_bottom():
       <ul>
         <li><a href="/schedule/">Class schedule</a></li>
         <li><a href="/guides/">All guides</a></li>
+        <li><a href="/refund-and-attendance-policy/">Refund &amp; attendance policy</a></li>
         <li><a href="/georgia-dui-school-guide/">Georgia DUI School Guide</a></li>
         <li><a href="/get-license-back-after-dui-georgia/">License Reinstatement</a></li>
         <li><a href="/#faq">FAQ</a></li>
